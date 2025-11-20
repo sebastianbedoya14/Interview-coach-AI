@@ -1,0 +1,7 @@
+{
+  "name": "AI Interview Coach",
+  "description": "A minimalist, conversational AI app to practice job interviews using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
